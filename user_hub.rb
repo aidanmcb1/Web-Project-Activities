@@ -1,3 +1,4 @@
+require './post'
 class UserHub
 
   attr_accessor :first_name, :last_name, :email, :phone, :posts
@@ -16,6 +17,6 @@ class UserHub
   end
 
   def to_s
-    puts("UserHub: " + @first_name + " " + @last_name + " Email: " + @email + " Phone: " + @phone + "Number of posts" + @posts.length)
+    puts("UserHub: #{@first_name} #{@last_name}, Email: #{@email}, Phone: #{@phone}, Number of posts: #{@posts.length.to_s}")
   end
 end

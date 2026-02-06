@@ -6,11 +6,12 @@ class Post
   def initialize(content)
     @post_id = @@id_count
     @@id_count += 1
-    @date = DateTime.now
+    @date = DateTime.now.to_s
     @content = content
   end
 
   def to_s
-    puts("Post " + @post_id + ", Date: " + @date + ", " + @content)
+    final = "Post #{@post_id}, Date: #{@date}, #{@content}"
+    puts final
   end
 end
