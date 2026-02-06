@@ -3,8 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="3b578927-898b-4af0-841d-00f7b4630cf6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/post.rb" beforeDir="false" afterPath="$PROJECT_DIR$/post.rb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user_hub.rb" beforeDir="false" afterPath="$PROJECT_DIR$/user_hub.rb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student.rb" beforeDir="false" afterPath="$PROJECT_DIR$/student.rb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -204,7 +203,7 @@
       <option name="presentableId" value="Default" />
       <updated>1770308493662</updated>
       <workItem from="1770308496360" duration="3201000" />
-      <workItem from="1770311723603" duration="1534000" />
+      <workItem from="1770311723603" duration="2558000" />
     </task>
     <servers />
   </component>
