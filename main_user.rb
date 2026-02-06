@@ -1,0 +1,12 @@
+require_relative './user_hub'
+
+hub = UserHub.new('FirstName', 'LastName', 'test@email.com', '1234567890')
+
+hub.add_post('test1')
+hub.add_post('test2')
+hub.add_post('test3')
+hub.add_post('test4')
+hub.add_post('test5')
+
+hub.to_s
+hub.posts.each(&:to_s)
