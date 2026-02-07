@@ -1,6 +1,7 @@
-require_relative './user_hub'
+require './people/user_hub'
+require './post'
 
-hub = UserHub.new('FirstName', 'LastName', 'test@email.com', '1234567890')
+hub = People::UserHub.new('FirstName', 'LastName', 'test@email.com', '1234567890')
 
 hub.add_post('test1')
 hub.add_post('test2')

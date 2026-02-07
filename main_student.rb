@@ -1,6 +1,8 @@
-require_relative './student'
+require './people/user_hub'
+require './people/student'
+require './post'
 
-hub = Student.new('FirstName', 'LastName', 'test@email.com', '1234567890', '11111', 'cse')
+hub = People::Student.new('FirstName', 'LastName', 'test@email.com', '1234567890', '11111', 'cse')
 
 hub.add_post('test1')
 hub.add_post('test2')
