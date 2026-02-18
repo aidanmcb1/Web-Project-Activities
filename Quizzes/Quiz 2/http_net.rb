@@ -1,4 +1,7 @@
+# frozen_string_literal: true
+
 require 'net/http'
+require_relative 'entry'
 
 def request(country)
   url = URI("http://universities.hipolabs.com/search?country=#{country}")
