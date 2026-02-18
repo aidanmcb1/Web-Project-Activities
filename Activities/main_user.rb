@@ -1,5 +1,5 @@
-require_relative './people/user_hub'
-require_relative './post'
+require_relative './people/er_hub'
+require_relative './st'
 
 class MainUser
 
