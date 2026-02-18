@@ -1,5 +1,5 @@
-require_relative './people/user_hub'
-require_relative './post'
+require_relative './people/er_hub'
+require_relative './st'
 
 PATTERN_NAME = /^[A-Z][A-Za-z]{3,}$/.freeze
 PATTERN_EMAIL = /^[A-Za-z]{1,}.[0-9]{1,}@osu.edu$/.freeze
